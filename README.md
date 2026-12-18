@@ -85,7 +85,7 @@ Pull requests and issues are welcome.
 
 ## Credits
 
-Built by [ykyritsis](https://github.com/ykyritsis) — 17 of the 18 commits, including the original design and implementation.
+Built by [@ykyritsis](https://github.com/ykyritsis) — 17 of the 18 commits, including the original design and implementation.
 
 One contribution from [@SapirKro](https://github.com/SapirKro) ([PR #3](https://github.com/ykyritsis/ChatGPT-code-preview/pull/3), August 2024), which hides the preview button for terminal-style code blocks that have no visual output to show.
 
